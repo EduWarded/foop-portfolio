@@ -45,7 +45,7 @@ Now, programming for me is planning first, then writing small pieces that work t
 I'm proudest of my **Intramurals Scoreboard Tracker** (PT1), a Java console program I made with my partners **Patrick Crismondo** and **Joefrenz Eyog**. It was the first time I built something that solves a real school problem: keeping track of scores during intramurals. Working on the whole scoreboard system with help from my partners, and seeing it all work at the end, gave me the biggest feeling of accomplishment.
 
 ### The program that almost made me give up
-The **CoopItem, Uniform, and Book** inheritance activity. My program kept printing `Size: null` and I couldn't see why. It turned out I was comparing Strings with `==` instead of `.equals()`. I also got a "missing return statement" error because my `setPrice` method was written with a return type instead of `void`. It was frustrating, but once I understood both mistakes, I stopped making them.
+The **CoopItem, Uniform, and Book** inheritance activity. My program kept printing Size: null and I couldn't see why. It turned out I was comparing Strings with == instead of .equals(). I also got a "missing return statement" error because my setPrice method was written with a return type instead of void. It was frustrating, but once I understood both mistakes, I stopped making them.
 
 ---
 
@@ -67,13 +67,13 @@ The **CoopItem, Uniform, and Book** inheritance activity. My program kept printi
 - **My best program here:** [Grade Classification](03-Methods-and-Arrays/Grade%20Classificiation)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** I learned how to create classes and objects, use constructors, and protect data with private fields and getters and setters. For example, `setPrice` only changes the price if the new value is more than 0.
-- **What was hard, and what helped:** The activity that was hard in this topic was the **School Coop Item** VPL activity. I struggled to understand why a setter is `void` and not `static`. What helped was learning that instance variables belong to each object, so the method needs `this` to know which object's value to change.
+- **What I learned:** I learned how to create classes and objects, use constructors, and protect data with private fields and getters and setters. For example, setPrice only changes the price if the new value is more than 0.
+- **What was hard, and what helped:** The activity that was hard in this topic was the **School Coop Item** VPL activity. I struggled to understand why a setter is void and not static. What helped was learning that instance variables belong to each object, so the method needs this to know which object's value to change.
 - **My best program here:** [School Coop Item](04-Classes-and-Objects/School%20Coop%20Item)
 
 ### Topic 5: Inheritance
-- **What I learned:** I learned here how a child class like `Uniform` can extend a parent class like `CoopItem`, call `super(name, price)` in its constructor, and override `showInfo()` to add its own details. Inheritance lets `Uniform` and `Book` reuse `name` and `price` from `CoopItem` instead of rewriting them, and `super.showInfo()` lets each child print the parent's output before adding its own line, like `Size: M`.
-- **What was hard, and what helped:** The **CoopItem, Uniform, and Book** VPL activity. My program kept printing `Size: null` even with a valid size. Comparing the expected output with my output line by line helped me find two mistakes: I used `==` instead of `.equals()` to compare Strings, and my error message was missing the word "or".
+- **What I learned:** I learned here how a child class like Uniform can extend a parent class like CoopItem, call super(name, price) in its constructor, and override showInfo() to add its own details. Inheritance lets Uniform and Book reuse name and price from CoopItem instead of rewriting them, and super.showInfo() lets each child print the parent's output before adding its own line, like Size: M.
+- **What was hard, and what helped:** The **CoopItem, Uniform, and Book** VPL activity. My program kept printing Size: null even with a valid size. Comparing the expected output with my output line by line helped me find two mistakes: I used == instead of .equals() to compare Strings, and my error message was missing the word "or".
 - **My best program here:** [School Coop Item (Inheritance)](05-Inheritance/School%20Coop%20Item%20%28Inheritance%29)
 
 ---
