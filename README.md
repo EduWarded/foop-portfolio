@@ -86,4 +86,4 @@ Yes, Pre-CS helped me a lot. Before this strand, I wasn't sure what I wanted to 
 > There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-Don't be afraid of error messages. They look scary at first, but they usually tell you exactly which line is wrong. When your output doesn't match the expected one, compare it line by line, because small things like a missing word or a `null` can show you the bug. You will get stuck, and that's normal. Ask for help early instead of struggling alone, because every bug you fix makes you a better programmer. Keep going, and you'll be proud of what you build.
+Don't be afraid of error messages. They look scary at first, but they usually tell you exactly which line is wrong. When your output doesn't match the expected one, compare it line by line, because small things like a missing word or a null can show you the bug. You will get stuck, and that's normal. Ask for help early instead of struggling alone, because every bug you fix makes you a better programmer. Keep going, and you'll be proud of what you build.
